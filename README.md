@@ -2,144 +2,179 @@
 
 ### Learn More. Practice More. Live Bigger.
 
-**ApreVita** is an all-in-one multilingual learning platform designed to make learning languages easier, more interactive, and more engaging.
+---
 
-As a UI/UX Design graduation project developed as part of the **Digital Egypt Pioneers Initiative (DEPI)**, ApreVita brings language courses, interactive practice, educational games, examinations, and AI-powered learning assistance together in one platform.
+## 1. Project Name
+
+**ApreVita – Language Journey**
+
+**Project Category:** Educational Technology – Multilingual Learning Platform
+
+**Project Track:** UI/UX Design
+
+**Program:** Digital Egypt Pioneers Initiative (DEPI)
+
+**Design Tool:** Figma
 
 ---
 
-## 🌍 About the Project
+## 2. Project Idea
 
-Learning a new language requires more than studying vocabulary and grammar. Learners need opportunities to practice different skills, evaluate their progress, and receive personalized support.
+### Overview
 
-ApreVita aims to solve the problem of fragmented learning resources by providing a unified learning experience where users can study, practice, communicate, and improve their language skills in one place.
+ApreVita is an all-in-one multilingual learning platform designed to make language learning easier, more interactive, and more engaging.
 
-The platform combines structured courses, seven language-learning skills, AI assistance, gamification, and progress tracking to create an engaging learning journey.
+The platform provides users with an integrated learning experience where they can learn multiple languages, enroll in courses, practice different language skills, take examinations, play educational games, and receive AI-powered learning assistance.
 
-## 🎯 Project Goals
+### Problem Statement
 
-- Provide one platform for learning multiple languages.
-- Develop all essential language skills.
-- Offer interactive courses and learning materials.
-- Support learners through AI-powered assistance.
-- Make language learning more engaging through gamification.
-- Help users track their learning progress.
-- Provide structured learning paths and level-based assessments.
+Language learners often rely on multiple platforms and resources to develop their language skills. This can make the learning journey fragmented and limit opportunities for practical application and personalized support.
 
----
+### Proposed Solution
 
-## ✨ Key Features
+ApreVita aims to solve this problem by bringing different language-learning activities together in one platform.
 
-### 1. Personalized Dashboard
-- Personalized welcome experience.
-- Learning statistics and progress tracking.
-- XP points and daily learning streaks.
-- Current courses and learning activities.
-- Quick access to platform features.
+### Main Features
 
-### 2. Seven Language Practice Skills
+- **Personalized Dashboard:** Learning statistics, progress tracking, XP points, and daily streaks.
+- **Seven Language Skills:** Listening, Writing, Reading, Speaking, Vocabulary, Grammar, and Pronunciation.
+- **Interactive Courses:** Structured courses and educational materials.
+- **Examinations:** Language assessments based on CEFR levels (A1–C2).
+- **AI Assistant:** AI-powered explanations, writing corrections, vocabulary assistance, and learning suggestions.
+- **Gamification:** Word Match, Sentence Builder, and Learning Journey Map.
+- **Rewards:** XP points, achievements, badges, and leaderboards.
+- **User Profile:** Personal learning information, achievements, and progress.
 
-ApreVita focuses on developing seven essential language skills:
+### Supported Languages
 
-| Skill | Description |
-|---|---|
-| 🎧 Listening | Practice through educational videos, podcasts, and audio content. |
-| ✍️ Writing | Improve writing through interactive exercises and AI feedback. |
-| 📖 Reading | Explore stories and articles with reading assistance. |
-| 🗣️ Speaking | Practice conversations with AI voice agents. |
-| 📚 Vocabulary | Learn new words, translations, pronunciation, and examples. |
-| 📝 Grammar | Study grammar lessons and practice with interactive exercises. |
-| 🔊 Pronunciation | Practice pronunciation and receive AI-powered feedback. |
+English, German, French, Spanish, Korean, Japanese, Chinese, Italian, and Arabic.
 
-### 3. Interactive Courses
-- Explore available language courses.
-- Browse current, new, and completed courses.
-- View course details and learning progress.
-- Follow structured learning content.
+### Target Audience
 
-### 4. Exams & Assessments
-- CEFR-based language levels (A1, A2, B1, B2, C1, C2).
-- Grammar and vocabulary exams.
-- Reading and listening assessments.
-- Writing examinations.
-- Comprehensive level tests.
-- Results and performance analysis.
-
-### 5. AI-Powered Learning Assistant 🤖
-The AI Assistant supports learners throughout their learning journey by providing:
-- Grammar explanations.
-- Vocabulary assistance.
-- Writing corrections.
-- Reading support.
-- Learning suggestions.
-- Exercise recommendations.
-- Personalized learning assistance.
-
-### 6. Gamification & Interactive Games 🎮
-ApreVita makes learning more enjoyable through:
-- Learning Journey Map.
-- Word Match Game.
-- Sentence Builder Game.
-- Interactive challenges.
-- XP points and achievements.
-- Daily streaks and rewards.
-- Leaderboard.
-
-### 7. User Profile & Progress
-- Personal learning information.
-- Selected languages and learning levels.
-- Course and exam progress.
-- XP points and achievements.
-- Learning statistics and preferences.
-
----
-
-## 🌐 Supported Languages
-
-ApreVita supports nine languages:
-
-- 🇬🇧 English
-- 🇩🇪 German
-- 🇫🇷 French
-- 🇪🇸 Spanish
-- 🇰🇷 Korean
-- 🇯🇵 Japanese
-- 🇨🇳 Chinese
-- 🇮🇹 Italian
-- 🇸🇦 Arabic
-
----
-
-## 👥 Target Audience
-
-ApreVita is designed for:
 - Students.
 - Beginner language learners.
 - Intermediate learners.
 - Advanced learners.
-- Anyone interested in learning multiple languages.
+- People interested in learning multiple languages.
 
 ---
 
-## 🎨 UI/UX Design
+## 3. Team Members
 
-The project focuses on creating an engaging, intuitive, and user-friendly learning experience.
+| Role | Name |
+|---|---|
+| Team Leader | Toqaa Ahmed Omar |
+| Team Member | Nada Awad Shawqy |
+| Team Member | Noha Mostafa Fawzy |
+| Team Member | Eman Sobhy Fouad |
 
-Our design approach emphasizes:
-- User-centered design.
-- Clear information architecture.
-- Intuitive navigation.
-- Consistent UI components.
-- Accessible and readable interfaces.
-- Interactive learning experiences.
-- Gamification and user engagement.
-- Consistent visual identity.
+---
 
-### 🎨 Visual Identity
+## 4. Work Plan
 
-The visual identity combines dark purple and lavender to create a modern, friendly, and futuristic learning environment.
+The project work plan is organized into the following main phases:
 
-**Color Palette:**
+| Phase | Activities |
+|---|---|
+| 01. Research & Discovery | Understanding the problem, identifying target users, and defining project objectives. |
+| 02. Brainstorming | Generating ideas and organizing the platform concept. |
+| 03. UX Planning | Defining user journeys, information architecture, and navigation structure. |
+| 04. UI Design | Developing the visual identity, layouts, components, and interface screens. |
+| 05. Prototyping | Connecting interface screens and designing interactive user flows in Figma. |
+| 06. Final Review | Reviewing the design consistency and overall user experience. |
+
+
+---
+
+## 5. Roles & Responsibilities
+
+### Team Leader – Toqaa Ahmed Omar
+- Team coordination and communication.
+- Following up on project progress.
+- Supporting task organization and collaboration.
+
+### Team Members
+
+**Nada Awad Shawqy**
+- UI/UX project collaboration.
+- Contributing to the design process and project deliverables.
+
+**Noha Mostafa Fawzy**
+- UI/UX project collaboration.
+- Contributing to the design process and project deliverables.
+
+**Eman Sobhy Fouad**
+- UI/UX project collaboration.
+- Contributing to the design process and project deliverables.
+
+*Note: Individual task assignments should be updated according to the team's actual division of responsibilities.*
+
+### Shared Team Responsibilities
+- Research and idea development.
+- User experience planning.
+- Interface design.
+- Prototyping.
+- Design review and improvement.
+- Project documentation.
+
+---
+
+## 6. KPIs (Key Performance Indicators)
+
+The following KPIs are proposed indicators for evaluating the project's design and user experience:
+
+| KPI | Measurement Purpose |
+|---|---|
+| Task Completion Rate | Measures whether users can complete essential tasks successfully. |
+| Navigation Efficiency | Evaluates how easily users navigate between platform sections. |
+| Usability Score | Measures users' perceived ease of using the platform. |
+| User Satisfaction | Evaluates overall satisfaction with the learning experience. |
+| Prototype Interaction Success | Measures successful completion of key prototype user flows. |
+| Feature Accessibility | Evaluates how easily users can discover and access platform features. |
+| Learning Engagement | Evaluates interaction with courses, practice activities, and games. |
+
+**Important:** These are proposed evaluation metrics, not measured project results. Actual KPI values should be added after usability testing or user evaluation.
+
+---
+
+## 7. Instructor
+
+**Instructor Name:** [Eman Abdellatif]
+
+**Program:** Digital Egypt Pioneers Initiative (DEPI)
+
+
+---
+
+## 8. Project Files
+
+Explore the project documentation, brainstorming, UX case study, and UI designs through the following Figma links.
+
+### 01. Brainstorming & Planning
+
+[🔗 ApreVita – Brainstorming Board](https://www.figma.com/board/ptvT4C5VI5voXvDpdlX3Ug/Aproveita-a-vida?node-id=0-1&t=xvKTfVEjYjn8VttO-1)
+
+### 02. UX Case Study
+
+[🔗 ApreVita – Case Study](https://www.figma.com/design/JfUL19BxlXnt8AYnhupJTb/Case-Study?node-id=0-1&t=iZrfSfgNJaM39E3O-1)
+
+### 03. UI Design & Prototype
+
+[🔗 ApreVita – UI Design](https://www.figma.com/design/YtO9LDHn4fgEL3RayosOvs/Aprevita-a-vita?node-id=0-1&p=f)
+
+---
+
+## 🎨 Design Tools & Visual Identity
+
+### Main Design Tool
+
+**Figma**
+- UI Design.
+- Interface Components.
+- Prototyping.
+- Design Organization.
+
+### Color Palette
 
 | Color | Hex Code |
 |---|---|
@@ -150,58 +185,24 @@ The visual identity combines dark purple and lavender to create a modern, friend
 | Light Lavender | `#E9D5FF` |
 | White | `#FFFFFF` |
 
-### Design Tool
-
-- **Figma** – UI Design, interface components, and prototyping.
-
----
-
-## 🔗 Project Links
-
-Explore the design process, case study, and final project:
-
-### 1. Brainstorming & Planning
-[View ApreVita – Brainstorming Board on Figma](https://www.figma.com/board/ptvT4C5VI5voXvDpdlX3Ug/Aproveita-a-vida?node-id=0-1&t=xvKTfVEjYjn8VttO-1)
-
-### 2. UX Case Study
-[View ApreVita – Case Study on Figma](https://www.figma.com/design/JfUL19BxlXnt8AYnhupJTb/Case-Study?node-id=0-1&t=iZrfSfgNJaM39E3O-1)
-
-### 3. UI Design & Prototype
-[Explore ApreVita – UI Design on Figma](https://www.figma.com/design/YtO9LDHn4fgEL3RayosOvs/Aprevita-a-vita?node-id=0-1&p=f)
+### Design Style
+- Modern and futuristic.
+- Friendly and engaging.
+- Purple and lavender visual identity.
+- Rounded UI components.
+- Neon purple effects.
+- Gamified learning experience.
 
 ---
 
-## 👩‍💻 Team Members
+## 🚀 Expected Project Outcome
 
-This project was created by:
+ApreVita aims to deliver an integrated multilingual learning experience that combines structured educational content, practical language activities, AI-assisted learning, and gamification.
 
-| Role | Name |
-|---|---|
-| **Team Leader** | Toqaa Ahmed Omar |
-| Team Member | Nada Awad Shawqy |
-| Team Member | Noha Mostafa Fawzy |
-| Team Member | Eman Sobhy Fouad |
+The main goal is to make language learning more accessible, organized, interactive, and motivating.
 
 ---
 
-## 🏆 Expected Outcome
-
-ApreVita aims to provide an integrated multilingual learning experience that combines education, practical language activities, AI assistance, and gamification.
-
-Our goal is to make language learning more accessible, organized, interactive, and motivating.
-
----
-
-## 🚀 Project Information
-
-- **Project Name:** ApreVita – Language Journey
-- **Project Category:** Educational Platform
-- **Project Track:** UI/UX Design
-- **Program:** Digital Egypt Pioneers Initiative (DEPI)
-- **Main Design Tool:** Figma
-
----
-
-### 💜 ApreVita – Your Global Learning Partner
+## 💜 ApreVita – Your Global Learning Partner
 
 **Learn More. Practice More. Live Bigger.**
