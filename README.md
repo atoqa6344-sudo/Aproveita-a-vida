@@ -155,6 +155,7 @@ Explore the project documentation, brainstorming, UX case study, and UI designs 
 [🔗 ApreVita – Brainstorming Board](https://www.figma.com/board/ptvT4C5VI5voXvDpdlX3Ug/Aproveita-a-vida?node-id=0-1&t=xvKTfVEjYjn8VttO-1)
 
 ### 02. UX Case Study
+Case Study Aprevita a vita
 
 [🔗 ApreVita – Case Study](https://www.figma.com/design/JfUL19BxlXnt8AYnhupJTb/Case-Study?node-id=0-1&t=iZrfSfgNJaM39E3O-1)
 
